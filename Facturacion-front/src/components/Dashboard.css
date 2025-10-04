@@ -1,0 +1,27 @@
+/* Contenedor principal del panel */
+.dashboard-container {
+    padding: 40px;
+    background-color: #f4f7f6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Título del panel */
+  .dashboard-title {
+    color: #333;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+    font-weight: bold;
+  }
+  
+  /* Grilla para los módulos */
+  .modules-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    width: 100%;
+    max-width: 1000px; /* Ajustado para 3 columnas */
+  }
+  

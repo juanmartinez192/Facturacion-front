@@ -1,0 +1,173 @@
+/* src/styles/Clientes.css */
+
+:root{
+  --bg:#eef6f8;
+  --card:white;
+  --muted:#9b9b9b;
+  --accent:#2b7bd6;
+  --danger:#c1bfc0;
+}
+
+*{box-sizing:border-box;font-family:Inter, system-ui, Arial, sans-serif;}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #dcdcdc;
+  margin: 0;
+  padding: 0;
+}
+
+/* Layout */
+.clientes-container {
+  display: flex;
+  height: 100vh;
+  padding: 40px 0;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.main-content {
+  width: 100%;
+}
+
+.content-wrapper.card {
+  background: var(--card);
+  padding: 36px;
+  border-radius: 6px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+/* Titles */
+.main-title {
+  font-size: 48px;
+  text-align: center;
+  margin: 4px 0 22px;
+  color: #2a2a2a;
+}
+
+/* Search */
+.search-bar {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 8px;
+  border: 2px solid rgba(0,0,0,0.08);
+  background: transparent;
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+/* rows */
+.search-row {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:6px;
+}
+.search-row h3 { margin:0; }
+
+/* Form row */
+.form-row {
+  display:flex;
+  gap:10px;
+  margin: 12px 0 18px;
+}
+.form-row input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid rgba(0,0,0,0.06);
+  font-size: 15px;
+}
+
+/* Table */
+.table-wrapper { margin-top: 8px; }
+.client-table, .report-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.client-table th, .client-table td, .report-table th, .report-table td {
+  padding: 14px 12px;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+.client-table thead th {
+  text-align: left;
+  font-weight: 700;
+}
+.center { text-align:center; }
+
+/* Actions */
+.actions, .row-buttons {
+  display:flex;
+  gap:12px;
+  margin-top: 18px;
+}
+.btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  background: #d9d9d9;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn-primary {
+  background: var(--accent);
+  color: white;
+}
+.btn-danger {
+  background: #c7c7c7;
+}
+
+/* Facturación specifics */
+.select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 2px solid rgba(0,0,0,0.06);
+  margin-bottom: 18px;
+}
+.totals{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-weight:600;
+  margin:8px 0;
+}
+.amount { font-weight:800; }
+
+/* meta row */
+.meta{
+  display:flex;
+  justify-content:space-between;
+  margin-top: 18px;
+  color: #444;
+}
+
+/* Report filter */
+.filter-row{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-top:10px;
+}
+.filter-row label {font-weight:600;}
+.filter-row input[type="date"]{
+  padding:10px;
+  border-radius:8px;
+  border:1px solid rgba(0,0,0,0.06);
+}
+
+/* Security checklist */
+.security-card { text-align:left; }
+.checklist { margin-top: 20px; display:flex; flex-direction:column; gap:12px; }
+.check { display:flex; align-items:center; gap:10px; font-size:18px; }
+.check input[type="checkbox"] { width:20px; height:20px; }
+
+/* small responsive */
+@media(max-width:740px){
+  .main-content { width: 92%; }
+  .main-title { font-size: 36px; }
+}

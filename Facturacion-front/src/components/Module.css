@@ -1,0 +1,30 @@
+/* Contenedor de cada tarjeta de módulo */
+.module-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  
+  /* Efecto al pasar el mouse */
+  .module-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Imagen del módulo */
+  .module-image {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 15px;
+  }
+  
+  /* Título del módulo */
+  .module-title {
+    color: #555;
+    font-size: 1rem;
+    font-weight: 600;
+  }
+  
