@@ -7,17 +7,27 @@ const Login = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
-    const hardcodedEmail = "root@gmail.com";
-    const hardcodedPassword = "1234";
+    try {
+      const response = await fetch('http://localhost:5000/login', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ email, password }),
+      });
 
-    if (email === hardcodedEmail && password === hardcodedPassword) {
-      alert("Inicio de sesión exitoso ✅");
-      navigate('/dashboard'); // Redirige al dashboard
-    } else {
-      alert("Credenciales incorrectas ❌");
+      if (response.ok) {
+        alert("Inicio de sesión exitoso ✅");
+        navigate('/dashboard'); // Redirige al dashboard
+      } else {
+        alert("Credenciales incorrectas ❌");
+      }
+    } catch (error) {
+      console.error('Error al iniciar sesión:', error);
+      alert("Error al intentar iniciar sesión. Por favor, inténtalo de nuevo más tarde.");
     }
   };
 
